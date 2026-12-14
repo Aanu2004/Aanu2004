@@ -1,3 +1,24 @@
+
+<div align="center">
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C9C8F&height=200&section=header&text=Hi%20there%2C%20welcome!&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Welcome banner" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C9C8F&center=true&vCenter=true&width=600&lines=Data+Analyst;Machine+Learning+Engineer;Turning+raw+data+into+insights;Building+intelligent+solutions" alt="Data Analyst and Machine Learning Engineer" />
+ 
+</div>
+ 
+## 🚀 About me
+ 
+I'm a **Data Analyst and Machine Learning Engineer** who loves turning raw data into insights people can act on. I combine **data visualization**, **predictive modeling** and **web technologies** to solve real-world problems.
+ 
+## 💡 What I do
+ 
+| | |
+|---|---|
+| 🔍 **Explore** | Analyze large datasets to uncover business insights and trends |
+| 🤖 **Predict** | Build machine learning models for data-driven decisions |
+| 📈 **Visualize** | Create interactive dashboards in Power BI and Tableau |
+| ⚙️ **Automate** | Streamline data cleaning and transformation with Python and SQL |
 # 💫 About Me:
 I’m a Data Analyst and Machine Learning Engineer passionate about turning raw data into insights and building intelligent solutions.  <br>I love combining data visualization, predictive modeling, and web technologies to solve real-world problems. <br><br>Analyzing large datasets to uncover business insights and trends <br>- Building predictive ML models for data-driven decision-making   <br>- Creating interactive dashboards using Power BI and Tableau  <br>- Automating data cleaning and transformation workflows with Python & SQL<br><br>📊 Data Analytics  <br>- Languages: Python, SQL<br>- Libraries: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn  <br>- Tools: Excel, Tableau, Jupyter Notebook <br>💻 Web Development<br>- Frontend: HTML, CSS, JavaScript, React.js  <br>- Backend: Node.js<br>- Databases: MongoDB, MySQL  <br>- Tools: GitHub, VS Code   <br><br>I can spend hours cleaning data and still enjoy it more than doing chores  <br>I enjoy turning boring spreadsheets into interactive dashboards<br>
 
