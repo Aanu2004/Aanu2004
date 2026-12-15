@@ -19,6 +19,7 @@ I'm a **Data Analyst and Machine Learning Engineer** who loves turning raw data 
 | 🤖 **Predict** | Build machine learning models for data-driven decisions |
 | 📈 **Visualize** | Create interactive dashboards in Power BI and Tableau |
 | ⚙️ **Automate** | Streamline data cleaning and transformation with Python and SQL |
+
 Languages: Python, SQL<br>- Libraries: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn  <br>- Tools: Excel, Tableau, Jupyter Notebook <br>💻 Web Development<br>- Frontend: HTML, CSS, JavaScript, React.js  <br>- Backend: Node.js<br>- Databases: MongoDB, MySQL  <br>- Tools: GitHub, VS Code   <br><br>I can spend hours cleaning data and still enjoy it more than doing chores  <br>I enjoy turning boring spreadsheets into interactive dashboards<br>
 
 
